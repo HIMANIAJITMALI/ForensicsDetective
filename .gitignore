@@ -22,6 +22,8 @@ html2pdf_pdfs/
 python_pdfs_expanded/
 weasyprint_pdfs/
 docx_articles/
+*_png/
+*.pkl
 
 # IDE
 .DS_Store
